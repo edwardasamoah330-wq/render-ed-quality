@@ -1,0 +1,6 @@
+{
+  "name": "Atelier BIM",
+  "description": "Collaborative architectural workspace uniting Revit, Autodesk, Rhino, ArchiCAD, and SketchUp with real-time 3D PBR rendering and AI building plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
